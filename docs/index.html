@@ -1,20 +1,25 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BeCityStudio</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="BeCityStudio, an independent game development studio. Download our game for free.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%224%201%2056%2062%22%20aria-hidden%3D%22true%22%3E%3Cpolygon%20fill%3D%22%233f7cff%22%20points%3D%2221.1%2C10.2%2032.0%2C16.5%2032.0%2C47.3%2021.1%2C41.0%22/%3E%3Cpolygon%20fill%3D%22%238a3df2%22%20points%3D%2232.0%2C16.5%2042.9%2C10.2%2042.9%2C41.0%2032.0%2C47.3%22/%3E%3Cpolygon%20fill%3D%22%23b9c4ff%22%20points%3D%2232.0%2C3.9%2042.9%2C10.2%2032.0%2C16.5%2021.1%2C10.2%22/%3E%3Cpolygon%20fill%3D%22%233f7cff%22%20points%3D%2233.2%2C27.7%2044.1%2C34.0%2044.1%2C54.3%2033.2%2C48.0%22/%3E%3Cpolygon%20fill%3D%22%238a3df2%22%20points%3D%2244.1%2C34.0%2055.0%2C27.7%2055.0%2C48.0%2044.1%2C54.3%22/%3E%3Cpolygon%20fill%3D%22%23b9c4ff%22%20points%3D%2244.1%2C21.4%2055.0%2C27.7%2044.1%2C34.0%2033.2%2C27.7%22/%3E%3Cpolygon%20fill%3D%22%233f7cff%22%20points%3D%229.0%2C34.7%2019.9%2C41.0%2019.9%2C54.3%209.0%2C48.0%22/%3E%3Cpolygon%20fill%3D%22%238a3df2%22%20points%3D%2219.9%2C41.0%2030.8%2C34.7%2030.8%2C48.0%2019.9%2C54.3%22/%3E%3Cpolygon%20fill%3D%22%23b9c4ff%22%20points%3D%2219.9%2C28.4%2030.8%2C34.7%2019.9%2C41.0%209.0%2C34.7%22/%3E%3Cpolygon%20fill%3D%22%233f7cff%22%20points%3D%2221.1%2C48.7%2032.0%2C55.0%2032.0%2C61.3%2021.1%2C55.0%22/%3E%3Cpolygon%20fill%3D%22%238a3df2%22%20points%3D%2232.0%2C55.0%2042.9%2C48.7%2042.9%2C55.0%2032.0%2C61.3%22/%3E%3Cpolygon%20fill%3D%22%23b9c4ff%22%20points%3D%2232.0%2C42.4%2042.9%2C48.7%2032.0%2C55.0%2021.1%2C48.7%22/%3E%3C/svg%3E">
 <script>
 /* =====================================================================
    BECITYSTUDIO SETTINGS - edit the values between the quotes, then save.
    Empty values show "To be announced" / "Wird noch bekannt gegeben".
    ===================================================================== */
 window.SITE_CONFIG = {
-  downloadUrl: "",                    // your download link, e.g. "https://example.com/game.zip"
-  gameName: "",                       // name of the game
-  description: { en: "", de: "" },    // short game description in both languages
-  version: "",                        // e.g. "1.0.0"
-  platform: "",                       // e.g. "Windows"
-  fileSize: "",                       // e.g. "450 MB"
-  releaseDate: "",                    // year-month-day, e.g. "2027-01-31"
-  screenshots: []                     // e.g. ["shot1.jpg", "shot2.jpg", "shot3.jpg"]
+  downloadUrl: "https://github.com/Enifoxis/BeCityStudio/releases/download/Alpha/oakride-state-roleplay-v0.0.1-alpha.zip",                    // your download link, e.g. "https://example.com/game.zip"
+  gameName: "Oakride State Roleplay",                       // name of the game
+  description: { en: "A roleplay game by BeCityStudio, currently in alpha testing.", de: "Ein Roleplay-Spiel von BeCityStudio, derzeit im Alpha-Test." },    // short game description in both languages
+  version: "Alpha Test V1",                        // e.g. "1.0.0"
+  platform: "Windows",                       // e.g. "Windows"
+  fileSize: "215 MB",                       // e.g. "450 MB"
+  releaseDate: "2026-12-07",                    // year-month-day, e.g. "2027-01-31"
+  screenshots: ["Picture 1", "Picture 2", "Picture 3"]                     // e.g. ["shot1.jpg", "shot2.jpg", "shot3.jpg"]
 };
 </script>
 <script>
@@ -195,6 +200,17 @@ button{cursor:pointer}
 .project p{color:var(--muted);flex:1}
 .project a{font:500 15px/1.3 var(--display);color:var(--blue);text-underline-offset:5px}
 
+.about .specs{margin-top:8px;font-size:16px}
+.about p+.specs+.more,.more{font:500 15px/1.3 var(--display);color:var(--blue);text-underline-offset:5px;align-self:flex-start}
+
+.crew{margin:0;padding:10px clamp(18px,4vw,40px)}
+.crew div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,5vw,56px);align-items:baseline;padding:18px 0;border-top:1px solid var(--line);transition:background-color .25s}
+.crew div:first-child{border-top:0}
+.crew div:hover{background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--purple) 16%,transparent),transparent)}
+.crew dt{text-align:right;color:var(--muted)}
+.crew dd{margin:0;font:500 clamp(20px,2.6vw,26px)/1.25 var(--display);overflow-wrap:anywhere}
+.crew .first dd{font-size:clamp(28px,4.4vw,42px);color:var(--purple);text-shadow:0 0 22px var(--glow)}
+
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .tilt{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out,filter .3s}
 .social-holder{display:flex;min-width:0;transition:filter .3s,transform .3s}
@@ -278,13 +294,15 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
 @keyframes popOut{to{opacity:0;transform:translateY(14px) scale(.96)}}
 @keyframes wipe{0%{transform:translateX(-101%)}42%,56%{transform:translateX(0)}100%{transform:translateX(101%)}}
 
-@media (max-width:980px){
+@media (max-width:1100px){
   .menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:2px;background:var(--panel);border-bottom:1px solid var(--line);padding:10px max(18px,env(safe-area-inset-right,0px)) 16px max(18px,env(safe-area-inset-left,0px));visibility:hidden;opacity:0;transform:translateY(-10px);transition:opacity .25s,transform .25s,visibility .25s;max-height:calc(100dvh - var(--nav-h));overflow:auto}
   .nav.open .menu{visibility:visible;opacity:1;transform:none}
   .menu a,.set-btn{width:100%;padding:13px 12px;font-size:16px}
   .menu a::after{right:auto;width:36px}
   .set-btn{margin:2px 0}
   .burger{display:block}
+}
+@media (max-width:980px){
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:8px;text-align:center}
   .monument{order:-1;height:260px}
   .hero::before{background:linear-gradient(180deg,transparent 20%,color-mix(in srgb,var(--bg) 74%,transparent) 55%,transparent)}
@@ -301,12 +319,16 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
   .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cta-row .btn{width:100%}
   .game,.about,.goals,.project,.set-box{padding:20px}
+  .crew div{grid-template-columns:minmax(0,1fr);gap:2px;padding:14px 0;text-align:center}
+  .crew dt{text-align:center;font-size:14px}
   .monument{height:230px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 </style>
+</head>
+<body>
 <canvas id="city" aria-hidden="true"></canvas>
 <div id="veil" aria-hidden="true"></div>
 <a class="skip" href="#main" data-i18n="skip" id="skip">Skip to content</a>
@@ -319,6 +341,7 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
       <li><a href="#home" data-route="home" data-i18n="navHome">Home</a></li>
       <li><a href="#download" data-route="download" data-i18n="navDownload">Download</a></li>
       <li><a href="#information" data-route="information" data-i18n="navInfo">Information</a></li>
+      <li><a href="#credits" data-route="credits" data-i18n="navCredits">Credits</a></li>
       <li><a href="#links" data-route="links" data-i18n="navLinks">Links</a></li>
       <li><button class="set-btn" id="openSettings" type="button" aria-haspopup="dialog">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7.2"/><path d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3M4.8 4.8l2.1 2.1M17.1 17.1l2.1 2.1M4.8 19.2l2.1-2.1M17.1 6.9l2.1-2.1"/></svg>
@@ -391,8 +414,14 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
       <div class="about-grid">
         <div class="cut about" data-reveal>
           <h3 data-i18n="aboutTitle">About the studio</h3>
-          <p data-i18n="aboutText">BeCityStudio is an independent game development studio. We develop our own computer game and offer it to players as a free download.</p>
-          <p data-i18n="aboutText2">This website is our home base. Here you will find the download and every channel where we share news.</p>
+          <p data-i18n="aboutText">BeCityStudio is an independent game development studio from Vienna, Austria. We develop our own computer game and offer it to players as a free download.</p>
+          <p data-i18n="aboutText2">Behind the studio is a team covering leadership, development, staff and community. This website is our home base for the download and all our channels.</p>
+          <dl class="specs">
+            <div><dt data-i18n="factPlace">Location</dt><dd data-i18n="factPlaceV">Vienna, Austria</dd></div>
+            <div><dt data-i18n="factStudio">Studio</dt><dd data-i18n="factStudioV">Independent</dd></div>
+            <div><dt data-i18n="factGame">Our game</dt><dd data-i18n="factGameV">Free download</dd></div>
+          </dl>
+          <a class="more" href="#credits" data-route="credits" data-i18n="teamLink">Meet the team</a>
         </div>
         <div class="cut goals" data-reveal>
           <h3 data-i18n="goalsTitle">Our goals</h3>
@@ -407,7 +436,7 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
       <div class="projects">
         <article class="cut project" data-reveal>
           <h3 data-i18n="proj1T">Our game</h3>
-          <p data-i18n="proj1">Our self-developed computer game, offered as a free download.</p>
+          <p data-i18n="proj1">Oakride State Roleplay, our self-developed game, offered as a free download.</p>
           <a href="#download" data-route="download" data-i18n="proj1Link">Go to download</a>
         </article>
         <article class="cut project" data-reveal>
@@ -416,6 +445,24 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
           <a href="#links" data-route="links" data-i18n="proj2Link">See our channels</a>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="sec-credits">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 data-i18n="navCredits">Credits</h2>
+        <p data-i18n="creditsLead">The people behind BeCityStudio.</p>
+      </header>
+      <dl class="cut crew" data-reveal>
+        <div class="first"><dt lang="en">Owner</dt><dd>Enifoxis</dd></div>
+        <div><dt lang="en">Co-Owner</dt><dd>MMario44</dd></div>
+        <div><dt lang="en">Director</dt><dd>Liam</dd></div>
+        <div><dt lang="en">Developer</dt><dd>TGIMB</dd></div>
+        <div><dt lang="en">Board of Staff</dt><dd>Brett</dd></div>
+        <div><dt lang="en">Assistant Board of Staff</dt><dd>Ryan.plist</dd></div>
+        <div><dt lang="en">Community Lead</dt><dd>Lsgadmin</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -443,19 +490,30 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
   </section>
 </main>
 
-<main id="view-imprint" class="imprint wrap" lang="de" hidden>
-  <article class="cut imprint-card">
+<main id="view-imprint" class="imprint wrap" hidden>
+  <article class="cut imprint-card" lang="de" hidden>
     <h1>Impressum und Offenlegung gemäß § 25 Mediengesetz</h1>
     <h2>Medieninhaber:</h2>
     <p>Aeneas Fuchs</p>
     <h2>Unternehmensgegenstand:</h2>
     <p>Private Bereitstellung eines selbst entwickelten Computerspiels zum kostenlosen Download.</p>
     <h2>Wohnort:</h2>
-    <p>Österreich</p>
+    <p>Wien, Österreich</p>
     <h2>Hinweis:</h2>
     <p>Diese Website dient ausschließlich der kostenlosen Bereitstellung eines Computerspiels. Es werden keine kostenpflichtigen Produkte oder Dienstleistungen angeboten.</p>
   </article>
-  <div class="imprint-back"><a class="btn btn-ghost" href="#home" data-route="home">Zurück zur Startseite</a></div>
+  <article class="cut imprint-card" lang="en">
+    <h1>Imprint and Disclosure pursuant to Section 25 of the Austrian Media Act</h1>
+    <h2>Media owner:</h2>
+    <p>Aeneas Fuchs</p>
+    <h2>Business purpose:</h2>
+    <p>Private provision of a self-developed computer game as a free download.</p>
+    <h2>Place of residence:</h2>
+    <p>Vienna, Austria</p>
+    <h2>Note:</h2>
+    <p>This website serves exclusively to provide a computer game free of charge. No paid products or services are offered.</p>
+  </article>
+  <div class="imprint-back"><a class="btn btn-ghost" href="#home" data-route="home" data-i18n="backHome">Back to home</a></div>
 </main>
 
 <footer class="footer">
@@ -463,7 +521,7 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
     <div class="foot-grid">
       <div>
         <a class="brand" href="#home" data-route="home"><svg viewBox="4 1 56 62" aria-hidden="true"><polygon fill="#3f7cff" points="21.1,10.2 32.0,16.5 32.0,47.3 21.1,41.0"/><polygon fill="#8a3df2" points="32.0,16.5 42.9,10.2 42.9,41.0 32.0,47.3"/><polygon fill="#b9c4ff" points="32.0,3.9 42.9,10.2 32.0,16.5 21.1,10.2"/><polygon fill="#3f7cff" points="33.2,27.7 44.1,34.0 44.1,54.3 33.2,48.0"/><polygon fill="#8a3df2" points="44.1,34.0 55.0,27.7 55.0,48.0 44.1,54.3"/><polygon fill="#b9c4ff" points="44.1,21.4 55.0,27.7 44.1,34.0 33.2,27.7"/><polygon fill="#3f7cff" points="9.0,34.7 19.9,41.0 19.9,54.3 9.0,48.0"/><polygon fill="#8a3df2" points="19.9,41.0 30.8,34.7 30.8,48.0 19.9,54.3"/><polygon fill="#b9c4ff" points="19.9,28.4 30.8,34.7 19.9,41.0 9.0,34.7"/><polygon fill="#3f7cff" points="21.1,48.7 32.0,55.0 32.0,61.3 21.1,55.0"/><polygon fill="#8a3df2" points="32.0,55.0 42.9,48.7 42.9,55.0 32.0,61.3"/><polygon fill="#b9c4ff" points="32.0,42.4 42.9,48.7 32.0,55.0 21.1,48.7"/></svg><span>BeCityStudio</span></a>
-        <p data-i18n="footTag">Independent game development studio.</p>
+        <p data-i18n="footTag">Independent game development studio from Vienna.</p>
       </div>
       <div>
         <h2 data-i18n="footNav">Pages</h2>
@@ -471,6 +529,7 @@ legend{font:500 15px/1.4 var(--display);color:var(--muted);margin-bottom:10px;pa
           <li><a href="#home" data-route="home" data-i18n="navHome">Home</a></li>
           <li><a href="#download" data-route="download" data-i18n="navDownload">Download</a></li>
           <li><a href="#information" data-route="information" data-i18n="navInfo">Information</a></li>
+          <li><a href="#credits" data-route="credits" data-i18n="navCredits">Credits</a></li>
           <li><a href="#links" data-route="links" data-i18n="navLinks">Links</a></li>
         </ul>
       </div>
@@ -866,11 +925,13 @@ window.City = (function () {
     set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage blocked: choice lasts for this visit */ } }
   };
 
-  /* ---------- translations (the Imprint is deliberately not in here: it stays German) ---------- */
+  /* ---------- translations (the legal Imprint texts live in the HTML, one block per language) ---------- */
   const I18N = {
     en: {
       skip: "Skip to content", menu: "Menu",
-      navHome: "Home", navDownload: "Download", navInfo: "Information", navLinks: "Links", navSettings: "Settings", navImprint: "Imprint",
+      navHome: "Home", navDownload: "Download", navInfo: "Information", navCredits: "Credits", navLinks: "Links", navSettings: "Settings", navImprint: "Imprint",
+      creditsLead: "The people behind BeCityStudio.", backHome: "Back to home", teamLink: "Meet the team",
+      factPlace: "Location", factPlaceV: "Vienna, Austria", factStudio: "Studio", factStudioV: "Independent", factGame: "Our game", factGameV: "Free download",
       heroKicker: "Independent game development studio",
       heroWelcome: "Welcome to BeCityStudio. We are an independent studio, and our self-developed game is yours to download for free.",
       heroDownload: "Download the game", heroAbout: "About the studio",
@@ -880,30 +941,32 @@ window.City = (function () {
       gameName: "Our game", gameDesc: "A computer game developed by BeCityStudio. More details are coming soon.",
       specVersion: "Version", specPlatform: "Platform", specSize: "File size", specDate: "Release date", specPrice: "Price", free: "Free",
       tba: "To be announced",
-      dlButton: "Download for free", dlSoon: "The download link is not online yet.", dlReady: "Opens your download.",
+      dlButton: "Download for free", dlSoon: "The download link is not online yet.", dlReady: "The download starts right away.",
       dlToast: "The download is not available yet. Follow us on Discord to hear when it is ready.",
       shots: "Screenshots", shotSoon: "Screenshot coming soon", shotOpen: "Enlarge screenshot", shotN: "Screenshot",
       prev: "Previous", next: "Next", close: "Close",
       infoTitle: "Information", aboutTitle: "About the studio",
-      aboutText: "BeCityStudio is an independent game development studio. We develop our own computer game and offer it to players as a free download.",
-      aboutText2: "This website is our home base. Here you will find the download and every channel where we share news.",
+      aboutText: "BeCityStudio is an independent game development studio from Vienna, Austria. We develop our own computer game and offer it to players as a free download.",
+      aboutText2: "Behind the studio is a team covering leadership, development, staff and community. This website is our home base for the download and all our channels.",
       goalsTitle: "Our goals",
       goal1T: "Make our own games", goal1: "Build worlds from our own ideas, with a style you can recognise.",
       goal2T: "Keep it free to get", goal2: "Offer our game as a free download, so anyone can try it.",
       goal3T: "Grow with players", goal3: "Listen to feedback and use it to make the game better.",
       projTitle: "Projects",
-      proj1T: "Our game", proj1: "Our self-developed computer game, offered as a free download.", proj1Link: "Go to download",
+      proj1T: "Our game", proj1: "Oakride State Roleplay, our self-developed game, offered as a free download.", proj1Link: "Go to download",
       proj2T: "What comes next", proj2: "News about updates and future projects will appear on our social channels.", proj2Link: "See our channels",
       linksTitle: "Links", linksLead: "Follow the studio and join the community.",
       ytText: "Videos from the studio", ttText: "Short clips", igText: "Pictures and updates", dcText: "Chat with the community", open: "Open",
-      footTag: "Independent game development studio.", footNav: "Pages", footSocial: "Social", footLegal: "Legal",
+      footTag: "Independent game development studio from Vienna.", footNav: "Pages", footSocial: "Social", footLegal: "Legal",
       copyright: "© 2026 BeCityStudio. All rights reserved.",
       setAppearance: "Appearance", setDark: "Dark Mode", setLight: "Light Mode", setLanguage: "Language",
       setSaved: "Your choices are saved in this browser.", done: "Done"
     },
     de: {
       skip: "Zum Inhalt springen", menu: "Menü",
-      navHome: "Startseite", navDownload: "Download", navInfo: "Information", navLinks: "Links", navSettings: "Einstellungen", navImprint: "Impressum",
+      navHome: "Startseite", navDownload: "Download", navInfo: "Information", navCredits: "Credits", navLinks: "Links", navSettings: "Einstellungen", navImprint: "Impressum",
+      creditsLead: "Die Menschen hinter BeCityStudio.", backHome: "Zurück zur Startseite", teamLink: "Lerne das Team kennen",
+      factPlace: "Standort", factPlaceV: "Wien, Österreich", factStudio: "Studio", factStudioV: "Unabhängig", factGame: "Unser Spiel", factGameV: "Kostenloser Download",
       heroKicker: "Unabhängiges Spieleentwicklungsstudio",
       heroWelcome: "Willkommen bei BeCityStudio. Wir sind ein unabhängiges Studio, und unser selbst entwickeltes Spiel kannst du kostenlos herunterladen.",
       heroDownload: "Spiel herunterladen", heroAbout: "Über das Studio",
@@ -913,23 +976,23 @@ window.City = (function () {
       gameName: "Unser Spiel", gameDesc: "Ein von BeCityStudio entwickeltes Computerspiel. Weitere Details folgen bald.",
       specVersion: "Version", specPlatform: "Plattform", specSize: "Dateigröße", specDate: "Erscheinungsdatum", specPrice: "Preis", free: "Kostenlos",
       tba: "Wird noch bekannt gegeben",
-      dlButton: "Kostenlos herunterladen", dlSoon: "Der Download-Link ist noch nicht online.", dlReady: "Öffnet deinen Download.",
+      dlButton: "Kostenlos herunterladen", dlSoon: "Der Download-Link ist noch nicht online.", dlReady: "Der Download startet sofort.",
       dlToast: "Der Download ist noch nicht verfügbar. Auf Discord erfährst du, wann es so weit ist.",
       shots: "Screenshots", shotSoon: "Screenshot folgt", shotOpen: "Screenshot vergrößern", shotN: "Screenshot",
       prev: "Zurück", next: "Weiter", close: "Schließen",
       infoTitle: "Information", aboutTitle: "Über das Studio",
-      aboutText: "BeCityStudio ist ein unabhängiges Spieleentwicklungsstudio. Wir entwickeln unser eigenes Computerspiel und stellen es als kostenlosen Download bereit.",
-      aboutText2: "Diese Website ist unsere Basis. Hier findest du den Download und alle Kanäle, auf denen wir Neuigkeiten teilen.",
+      aboutText: "BeCityStudio ist ein unabhängiges Spieleentwicklungsstudio aus Wien, Österreich. Wir entwickeln unser eigenes Computerspiel und stellen es als kostenlosen Download bereit.",
+      aboutText2: "Hinter dem Studio steht ein Team für Leitung, Entwicklung, Staff und Community. Diese Website ist unsere Basis für den Download und alle unsere Kanäle.",
       goalsTitle: "Unsere Ziele",
       goal1T: "Eigene Spiele machen", goal1: "Welten aus eigenen Ideen bauen, mit einem Stil, den man wiedererkennt.",
       goal2T: "Kostenlos zugänglich", goal2: "Unser Spiel als kostenlosen Download anbieten, damit alle es ausprobieren können.",
       goal3T: "Mit der Community wachsen", goal3: "Auf Feedback hören und damit das Spiel besser machen.",
       projTitle: "Projekte",
-      proj1T: "Unser Spiel", proj1: "Unser selbst entwickeltes Computerspiel, als kostenloser Download.", proj1Link: "Zum Download",
+      proj1T: "Unser Spiel", proj1: "Oakride State Roleplay, unser selbst entwickeltes Spiel, als kostenloser Download.", proj1Link: "Zum Download",
       proj2T: "Was als Nächstes kommt", proj2: "Neuigkeiten zu Updates und künftigen Projekten findest du auf unseren Social-Media-Kanälen.", proj2Link: "Zu unseren Kanälen",
       linksTitle: "Links", linksLead: "Folge dem Studio und werde Teil der Community.",
       ytText: "Videos aus dem Studio", ttText: "Kurze Clips", igText: "Bilder und Neuigkeiten", dcText: "Chatte mit der Community", open: "Öffnen",
-      footTag: "Unabhängiges Spieleentwicklungsstudio.", footNav: "Seiten", footSocial: "Social Media", footLegal: "Rechtliches",
+      footTag: "Unabhängiges Spieleentwicklungsstudio aus Wien.", footNav: "Seiten", footSocial: "Social Media", footLegal: "Rechtliches",
       copyright: "© 2026 BeCityStudio. Alle Rechte vorbehalten.",
       setAppearance: "Darstellung", setDark: "Dunkelmodus", setLight: "Hellmodus", setLanguage: "Sprache",
       setSaved: "Deine Auswahl wird in diesem Browser gespeichert.", done: "Fertig"
@@ -945,12 +1008,20 @@ window.City = (function () {
   let shotIndex = 0;
 
   function shotNode(i) {
-    const src = (CFG.screenshots || [])[i];
-    if (src) {
+    const name = (CFG.screenshots || [])[i];
+    if (name) {
+      /* a name without an ending is tried with the usual picture formats */
+      const list = /\.(png|jpe?g|webp|gif)$/i.test(name) ? [name] : ["png", "jpg", "jpeg", "webp", "PNG", "JPG"].map(x => name + "." + x);
       const img = document.createElement("img");
-      img.className = "shot-img"; img.src = src; img.alt = t("shotN") + " " + (i + 1);
+      let n = 0;
+      img.className = "shot-img"; img.alt = t("shotN") + " " + (i + 1);
+      img.onerror = () => { if (++n < list.length) img.src = encodeURI(list[n]); else img.replaceWith(placeholder(i)); };
+      img.src = encodeURI(list[0]);
       return img;
     }
+    return placeholder(i);
+  }
+  function placeholder(i) {
     const box = document.createElement("div");
     box.className = "ph v" + (i % 3 + 1);
     const label = document.createElement("span");
@@ -994,7 +1065,9 @@ window.City = (function () {
     const btn = $("#dlBtn"), url = String(CFG.downloadUrl || "").trim();
     if (url && !/^javascript:/i.test(url)) {
       btn.href = url;
-      if (/^https?:\/\//i.test(url)) { btn.target = "_blank"; btn.rel = "noopener noreferrer"; }
+      /* GitHub release files download in place; a new tab is only needed inside an embedded preview */
+      const inPlace = window.self === window.top && /^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//i.test(url);
+      if (!inPlace && /^https?:\/\//i.test(url)) { btn.target = "_blank"; btn.rel = "noopener noreferrer"; }
       $("#dlState").textContent = t("dlReady");
     } else $("#dlState").textContent = t("dlSoon");
   }
@@ -1017,6 +1090,7 @@ window.City = (function () {
     $$("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
     $$("[data-i18n-label]").forEach(el => el.setAttribute("aria-label", t(el.dataset.i18nLabel)));
     $("#lang-" + lang).checked = true;
+    $$(".imprint-card").forEach(el => { el.hidden = el.lang !== lang; });
     const toastEl = $("#toast");
     if (toastEl.dataset.key) toastEl.textContent = t(toastEl.dataset.key);
     renderDownload(); renderShots();
@@ -1059,7 +1133,7 @@ window.City = (function () {
   document.addEventListener("click", e => { if (!nav.contains(e.target)) closeMenu(); });
 
   /* ---------- pages and smooth scrolling ---------- */
-  const SECTIONS = ["home", "download", "information", "links"];
+  const SECTIONS = ["home", "download", "information", "credits", "links"];
   let view = "site", wipeTimer = 0;
   const hashName = () => {
     const h = location.hash.slice(1);
@@ -1202,5 +1276,5 @@ window.City = (function () {
   if (location.hash) { swap(false); window.addEventListener("load", () => swap(false), { once: true }); } else spy();
 })();
 </script>
-
-</body></html>
+</body>
+</html>
